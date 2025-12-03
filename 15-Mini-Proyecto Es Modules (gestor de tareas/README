@@ -1,0 +1,149 @@
+# 📝 Gestor de Tareas - Mini Proyecto
+
+Un gestor de tareas interactivo y moderno desarrollado con JavaScript modular, que permite gestionar tareas personales con persistencia de datos y estadísticas dinámicas.
+
+## ✨ Características
+
+- ✅ **Añadir nuevas tareas** mediante input o tecla Enter
+- ✅ **Marcar tareas como completadas** con un clic
+- ✅ **Eliminar tareas** individualmente
+- ✅ **Persistencia automática** en localStorage
+- ✅ **Estadísticas dinámicas** con carga diferida (lazy loading)
+- ✅ **Interfaz visual atractiva** con gradientes y animaciones
+- ✅ **Totalmente responsive** (adaptado a móviles y tablets)
+
+## 🏗️ Estructura del Proyecto
+gestor-tareas/
+│
+├── index.html # Estructura principal HTML
+├── styles.css # Estilos CSS con diseño moderno
+├── main.js # Punto de entrada de la aplicación
+│
+├── storage.js # Módulo para gestión de localStorage
+├── tasks.js # Módulo para lógica de tareas
+├── ui.js # Módulo para renderizado de interfaz
+└── stats.js # Módulo de estadísticas (carga diferida)
+
+text
+
+## 🚀 Cómo Empezar
+
+1. **Clona o descarga** el proyecto
+2. **Abre `index.html`** en tu navegador web
+3. **¡Comienza a añadir tareas!**
+
+No se requieren instalaciones ni dependencias externas - funciona directamente en cualquier navegador moderno.
+
+## 📖 Uso
+
+### Añadir Tarea
+1. Escribe una tarea en el campo de texto
+2. Haz clic en "Agregar" o presiona la tecla Enter
+
+### Marcar como Completada
+- Haz clic en el botón **✓** junto a cualquier tarea
+- La tarea se marcará como completada (línea a través del texto)
+
+### Eliminar Tarea
+- Haz clic en el botón **🗑** junto a cualquier tarea
+- La tarea será eliminada permanentemente
+
+### Ver Estadísticas
+- Haz clic en el botón **"Ver estadísticas"**
+- Se mostrarán métricas sobre:
+  - Total de tareas
+  - Tareas completadas
+  - Tareas pendientes
+  - Porcentaje de progreso
+
+## 🔧 Tecnologías Utilizadas
+
+- **HTML5** - Estructura semántica
+- **CSS3** - Estilos modernos con Flexbox y animaciones
+- **JavaScript ES6+** - Lógica de aplicación
+- **Módulos ES6** - Arquitectura modular
+- **LocalStorage API** - Persistencia de datos
+- **Lazy Loading** - Carga diferida de módulos
+
+## 💡 Características Técnicas Destacadas
+
+### 🔄 Persistencia de Datos
+- Las tareas se guardan automáticamente en `localStorage`
+- Se recuperan al recargar la página
+
+### 🧩 Arquitectura Modular
+- Código separado en módulos con responsabilidades específicas
+- Fácil mantenimiento y escalabilidad
+
+### ⚡ Carga Diferida (Lazy Loading)
+- El módulo de estadísticas se carga solo cuando es necesario
+- Mejora el rendimiento inicial de la aplicación
+
+### 📱 Diseño Responsive
+- Se adapta perfectamente a distintos tamaños de pantalla
+- Interfaz optimizada para dispositivos móviles
+
+## 🎨 Diseño Visual
+
+- **Gradiente violeta** como fondo principal
+- **Tarjetas blancas** para las tareas con sombras sutiles
+- **Animaciones suaves** en interacciones
+- **Iconos intuitivos** para acciones
+- **Efectos hover** para mejorar la experiencia de usuario
+
+## 🔒 Almacenamiento de Datos
+
+Los datos se guardan en el navegador del usuario usando `localStorage`, lo que significa:
+
+- ✅ Los datos persisten entre sesiones
+- ✅ No se requiere servidor ni base de datos
+- ✅ Privacidad garantizada (datos no salen del navegador)
+
+## 🐛 Solución de Problemas
+
+### Las tareas no se guardan
+- Verifica que tu navegador permita localStorage
+- Asegúrate de no estar en modo incógnito (puede limitar storage)
+
+### Los botones no funcionan
+- Asegúrate de usar un navegador moderno
+- Verifica que JavaScript esté habilitado
+
+### Problemas de visualización en móvil
+- Recarga la página
+- Asegúrate de no tener zoom aplicado
+
+## 📄 Licencia
+
+Este proyecto está disponible como código abierto. Puedes usarlo, modificarlo y distribuirlo libremente.
+
+## 👨‍💻 Autor
+
+Proyecto educativo desarrollado para demostrar conceptos de JavaScript moderno, modularidad y diseño web responsive.
+
+---
+
+**✨ ¡Organiza tu día de manera eficiente con este gestor de tareas! ✨**
+Este README incluye:
+
+Descripción clara del proyecto
+
+Capturas de pantalla sugeridas (puedes añadirlas después)
+
+Características principales
+
+Estructura de archivos
+
+Instrucciones de uso detalladas
+
+Tecnologías utilizadas
+
+Características técnicas
+
+Diseño visual
+
+Información sobre almacenamiento
+
+Solución de problemas
+
+Licencia e información del autor
